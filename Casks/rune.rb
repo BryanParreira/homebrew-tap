@@ -1,6 +1,6 @@
 cask "rune" do
-  version "0.17.2"
-  sha256 "87993d6317658ab10e8f3f056ce26adfb5868ed6e731d5a523f13933963dbcad"
+  version "0.18.0"
+  sha256 "7ff5d7cf0f0da2c4d8cc61a381b9055e2a2210e321b203420a3f817aa4bf6603"
 
   url "https://github.com/BryanParreira/Rune/releases/download/v#{version}/Rune-#{version}.dmg"
   name "Rune"
